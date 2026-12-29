@@ -1,0 +1,22 @@
+name: Commit Island
+description: Island kecil yang memakan kotak kontribusi GitHub-mu dan makin panjang.
+author: techreyy
+branding: { icon: activity, color: blue }
+inputs:
+  akun: { description: Nama akun GitHub, default: "${{ github.repository_owner }}" }
+  keluaran: { description: Lokasi file SVG, default: dist/island.svg }
+  aksen: { description: "Warna island dan kotak, misalnya #7CF7FF", default: "#7CF7FF" }
+  latar: { description: "Warna latar, misalnya #08161C", default: "#08161C" }
+  bahasa: { description: "id atau en", default: id }
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: node "$GITHUB_ACTION_PATH/island.mjs" "$AKUN" "$KELUARAN"
+      env:
+        GITHUB_TOKEN: ${{ github.token }}
+        AKUN: ${{ inputs.akun }}
+        KELUARAN: ${{ inputs.keluaran }}
+        AKSEN: ${{ inputs.aksen }}
+        LATAR: ${{ inputs.latar }}
+        BAHASA: ${{ inputs.bahasa }}
