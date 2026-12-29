@@ -1,6 +1,6 @@
 # Commit Island
 
-Ular di profil GitHub sudah biasa. Ini **island kecil yang memakan kotak commit-mu**, dan badannya makin panjang setiap makan.
+Ular di profil GitHub sudah biasa. Ini **island kecil yang mengambil kotak commit-mu** dan menyimpannya di badan, jadi badannya makin panjang.
 
 ![Contoh Commit Island](contoh/cyan.svg)
 

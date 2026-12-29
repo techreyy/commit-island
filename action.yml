@@ -1,5 +1,5 @@
 name: Commit Island
-description: Island kecil yang memakan kotak kontribusi GitHub-mu dan makin panjang.
+description: Island kecil yang mengambil kotak kontribusi GitHub-mu dan makin panjang.
 author: techreyy
 branding: { icon: activity, color: blue }
 inputs:
